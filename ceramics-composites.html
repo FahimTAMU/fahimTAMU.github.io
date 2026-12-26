@@ -1,0 +1,158 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ceramics &amp; Metal-Matrix Composites | Fahim Khan</title><meta name="description" content="Three studies on 3D printing porous silicon carbide and infiltrating it with aluminum, told as one story."><style>
+:root{--maroon:#500000;--wine:#760d21;--ink:#242323;--muted:#625f5f;--line:#e6e0dc;--cream:#faf8f6;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;color:var(--ink);background:#fff;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.65}a{color:var(--maroon);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible{outline:3px solid #ad6b38;outline-offset:4px}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,'Times New Roman',serif;line-height:1.12}h2{font-size:clamp(28px,3.2vw,40px);font-weight:600;letter-spacing:-.025em;margin-bottom:24px}h2:after{content:"";display:block;width:47px;height:3px;background:var(--maroon);margin-top:13px}h3{font-size:20px;line-height:1.35}.wrap{max-width:1240px;margin:auto;padding:0 40px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}.head{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{border-left:4px solid var(--maroon);padding-left:14px;white-space:nowrap}.brand strong{font-family:Georgia,serif;font-size:29px;line-height:1.1;display:block;color:var(--ink)}.brand span{display:block;color:var(--muted);font-size:12px;letter-spacing:.01em}.nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.nav a{color:var(--ink);font-size:14px;font-weight:600;padding:6px 0;border-bottom:2px solid transparent}.nav a:hover{border-color:var(--maroon);color:var(--maroon);text-decoration:none}.nav a:first-child{color:var(--maroon)}
+.hero{display:grid;grid-template-columns:1.2fr .85fr;gap:65px;align-items:center;padding:58px 0 56px;border-bottom:1px solid var(--line)}h1{font-size:clamp(48px,6.7vw,80px);font-weight:600;letter-spacing:-.045em;margin-bottom:18px}.role{font-size:clamp(20px,2.5vw,29px);line-height:1.3;font-weight:600;max-width:700px}.affiliation{font-size:18px;color:var(--muted);margin-top:6px}.accent{width:52px;height:4px;background:var(--maroon);margin:24px 0}.intro{font-size:18px;max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0 16px}.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--maroon);color:white;border:1.5px solid var(--maroon);padding:11px 20px;border-radius:5px;font-weight:600;font-size:14px}.btn:hover{background:var(--wine);text-decoration:none;color:white}.btn.secondary{background:white;color:var(--maroon)}.btn.secondary:hover{background:var(--cream)}.links{display:flex;gap:17px;font-size:14px;flex-wrap:wrap}.photo,.project-media{position:relative;background:linear-gradient(145deg,#f1edeb,#e1dcda);overflow:hidden;display:grid;place-items:center;color:#746866}.photo{aspect-ratio:1.12;border-radius:3px}.placeholder{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:16px;font-size:13px;color:#6b5d59}.initials{font:600 70px Georgia,serif;letter-spacing:-.04em;color:#8b7773}.photo img,.project-media img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}.photo img[hidden],.project-media img[hidden]{display:none}
+section.block{padding:42px 0;border-bottom:1px solid var(--line)}.section-sub{margin:-11px 0 22px;color:var(--muted);max-width:760px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.project{border:1px solid var(--line);border-radius:5px;overflow:hidden;background:#fff}.project-media{aspect-ratio:1.66}.project-media .placeholder{font-size:14px}.project-media b{font-size:20px;font-family:Georgia,serif;color:#6c4544}.project-body{padding:19px}.project-body p{color:var(--muted);font-size:14px;margin-top:9px}.project-body details{margin-top:12px;font-size:14px}.project-body summary{color:var(--maroon);cursor:pointer;font-weight:600}.project-body details p{margin-top:9px}.timeline{display:grid;gap:0}.entry{display:grid;grid-template-columns:230px 1fr;gap:25px;padding:20px 0;border-bottom:1px solid var(--line)}.entry:last-child{border:0}.entry .when{font-size:14px;color:var(--muted)}.entry p{color:var(--muted);margin-top:5px}.entry strong{font-size:17px}.pubs{list-style:none;padding:0;margin:0}.pubs li{border-bottom:1px solid var(--line);padding:16px 0}.pubs li:last-child{border:0}.pubs p{font-size:14px;color:var(--muted);margin-top:4px}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.skill{background:var(--cream);border:1px solid var(--line);border-top:3px solid var(--maroon);padding:20px}.skill p{margin-top:8px;color:var(--muted);font-size:14px}.two{display:grid;grid-template-columns:1fr 1fr;gap:36px}.award-list{padding-left:20px;margin:0}.award-list li{margin:0 0 13px}.note{color:var(--muted);font-size:14px;margin-top:14px}.cv-box{padding:22px;background:var(--cream);border:1px solid var(--line)}footer{background:var(--cream);padding:30px 0;color:var(--muted);font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:1000px){.head{flex-direction:column;align-items:flex-start;padding-top:16px;padding-bottom:12px;gap:8px}.nav{gap:16px}html{scroll-padding-top:145px}.hero{gap:35px}.wrap{padding:0 28px}}
+@media(max-width:700px){header{position:relative}html{scroll-padding-top:20px}.wrap{padding:0 20px}.nav{gap:12px}.nav a{font-size:13px}.hero{grid-template-columns:1fr;padding:36px 0;gap:28px}.photo{max-width:460px;aspect-ratio:1.25}.cards,.skills,.two{grid-template-columns:1fr}.entry{grid-template-columns:1fr;gap:4px}.section-sub{margin-bottom:18px}section.block{padding:32px 0}}
+
+.nav{gap:17px}.project-body .project-link{display:inline-block;margin-top:15px;font-weight:700;font-size:14px}.project-body .project-link:hover{text-decoration:underline}.project-media:has(a){cursor:pointer}.project-media a{display:grid;place-items:center;width:100%;height:100%;position:absolute;inset:0}.project-body h3 a{color:var(--ink)}.entry ul,.project-detail ul{padding-left:20px;margin:10px 0 0}.entry li{margin-bottom:5px}.tag{color:var(--maroon);font-size:12px;font-weight:bold;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}.project-detail{max-width:900px}.project-detail p{margin:14px 0}.project-detail h1{font-size:clamp(35px,5vw,58px)}.detail-hero{padding:35px 0 42px;border-bottom:1px solid var(--line)}.detail-hero .project-media{margin-top:24px;aspect-ratio:2.3}.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.gallery figure{margin:0;border:1px solid var(--line)}.gallery figcaption{padding:12px;font-size:14px;color:var(--muted)}.gallery .project-media{aspect-ratio:1.65}.breadcrumb{font-size:14px;margin-bottom:18px}.pubs summary{cursor:pointer}.eyebrow{font-size:14px;color:var(--maroon);font-weight:bold}.edu-list strong{display:block}.edu-list{display:grid;gap:16px}.edu-item{padding-bottom:15px;border-bottom:1px solid var(--line)}.edu-item p{color:var(--muted);font-size:14px}.highlight{padding:20px;background:var(--cream);border-left:3px solid var(--maroon)}@media(max-width:700px){.gallery{grid-template-columns:1fr}}
+</style><style>.band{border-bottom:1px solid var(--line);padding:clamp(36px,5vw,68px) max(40px,calc((100vw - 1240px)/2 + 40px))}main .yel{background:var(--cream);color:var(--ink)}
+:root{--sic:#d9c3a5;--al:#8a1a30;--altx:var(--maroon);--soft:#efeae6;--mut:var(--muted);--bg:#fff}
+main ol,main ul,main dl,main dd,main figure{margin:0}.mg img{aspect-ratio:1.06;object-fit:cover;object-position:bottom}main img{display:block;width:100%}main .pair img{height:auto}main{overflow-wrap:break-word}
+.chero h1{font-size:clamp(34px,4.3vw,54px);letter-spacing:-.03em;margin-bottom:0}.climb strong,.rec dd{font-family:Georgia,serif;color:var(--maroon)}
+main figcaption,main .note{font-size:14px;line-height:1.5;color:var(--muted);margin-top:10px;max-width:80ch}.src{font-size:15px;color:var(--muted)}
+.txt p{max-width:62ch}.txt>*+*{margin-top:18px}.txt h2{margin-bottom:0}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:start}
+
+@media(max-width:1000px){.band{padding-inline:28px}}@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}@media(max-width:700px){.band{padding-inline:20px}}</style></head><body><header><div class="wrap head"><a class="brand" href="../index.html#home"><strong>Fahim Khan</strong><span>Advanced Manufacturing Researcher</span></a><nav class="nav" aria-label="Main navigation"><a href="../index.html#home">Home</a><a href="../index.html#research">Research</a><a href="../index.html#experience">Experience</a><a href="../index.html#education">Education</a><a href="../index.html#publications">Publications</a><a href="../index.html#skills">Skills</a><a href="../index.html#teaching">Teaching</a><a href="../index.html#awards">Awards</a><a href="../index.html#cv">CV</a></nav></div></header><main><style>.chero{padding-top:clamp(36px,6vw,84px)}.chero .two{align-items:end;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.chero h1{margin-top:14px}
+@media(max-width:860px){.chero .two{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="band chero"><p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#research">Research</a></p><div class="two"><div><p class="yr">Ceramic and metal matrix composites</p>
+<h1>Printing ceramic parts, then filling them with aluminum</h1></div>
+<div class="txt"><p>I make ceramic-metal composites by 3D printing porous silicon carbide and letting molten aluminum soak into it. This page follows that one idea through three papers, from a first sample that filled only near its surface to a recipe with known levers.</p>
+<p class="src">PhD candidate, Industrial &amp; Systems Engineering, Texas A&amp;M University. First and corresponding author of all three papers.</p></div></div></section>
+
+<style>
+.climb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(16px,3vw,48px);margin-top:32px}
+.climb div{border-top:3px solid var(--maroon);padding-top:14px}
+.climb strong{display:block;font-size:clamp(44px,8vw,104px);line-height:.95;font-weight:600;letter-spacing:-.04em}
+.climb span{display:block;margin-top:10px;max-width:30ch}
+.climb+.note{margin-top:32px}.yel .note{color:var(--muted)}
+@media(max-width:560px){.climb{grid-template-columns:minmax(0,1fr);gap:20px}.climb strong{font-size:64px}}
+</style>
+<section class="band yel"><h2>Each study produced a denser composite</h2>
+<div class="climb"><div><strong>2.36</strong><span>g/cm³ in 2025, the first proof that the route works</span></div><div><strong>2.65</strong><span>g/cm³ in 2026, after changing how the ceramic is bonded</span></div><div><strong>2.73</strong><span>g/cm³ in 2026, after tuning magnesium in the metal</span></div></div>
+<p class="note">Highest bulk density reported in each paper. Print settings and furnace conditions also changed between studies, and new phases form during infiltration, so density is a guide to filling and not a direct measure of it.</p></section>
+
+<style>
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:36px}
+.steps svg{display:block;width:100%;height:auto;background:var(--soft);margin-bottom:14px}.steps p{font-size:16px;margin-top:6px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="process"><div class="two"><h2>Why print the ceramic first</h2><div class="txt"><p>Silicon carbide brings hardness and heat conduction. Aluminum brings toughness and low weight. Together they suit aerospace, automotive and defense parts, but the finished composite is difficult and costly to machine.</p><p>So I shape the part while it is still powder. The pores left by printing become the channels that the metal flows through.</p></div></div>
+<ol class="steps" id="steps">
+<li><svg id="s0" viewBox="0 0 240 180" role="img" aria-label="Loose grains with drops of binder"></svg><h3>Print</h3><p>Binder is jetted onto silicon carbide powder, layer by layer, then cured at 125 °C.</p></li>
+<li><svg id="s1" viewBox="0 0 240 180" role="img" aria-label="Grains with a thin oxide skin"></svg><h3>Bond</h3><p>Binder burns out at 470 °C. Heating in air then grows a thin silica skin that joins the grains.</p></li>
+<li><svg id="s2" viewBox="0 0 240 180" role="img" aria-label="Metal entering the pores from one side"></svg><h3>Infiltrate</h3><p>The part is buried in aluminum and magnesium powder and heated under inert gas. The melt is drawn in.</p></li>
+<li><svg id="s3" viewBox="0 0 240 180" role="img" aria-label="Grains surrounded by metal"></svg><h3>Examine</h3><p>Density, X-ray diffraction, electron microscopy, element maps and hardness show what formed.</p></li></ol>
+<p class="note">Schematic, not to scale. Steps 2 and 3 show the 2026 process; the 2025 study sintered at 1700 °C and infiltrated under nitrogen at 25 psi.</p></section>
+
+<style>
+.ch{border-top:1px solid var(--line)}.yr{font-weight:600;color:var(--altx)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pair p{font-size:16px;margin-top:8px;line-height:1.4}
+.bars{display:grid;gap:14px;margin-top:32px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.4em;gap:12px;align-items:center;font-size:16px}
+.track{height:26px;display:flex;background:var(--soft)}.track i{display:block;height:100%}.s{background:var(--sic)}.m{background:var(--al)}
+.row b{font-weight:600;text-align:right}
+</style>
+<section class="band ch" id="story"><div class="two"><div class="txt"><p class="yr">2025, the first attempt</p><h2>It worked, but only near the surface</h2>
+<p>As far as we knew, nobody had reported making this composite by binder jetting followed by metal infiltration. I printed preforms, sintered them at 1700 °C and infiltrated them at 1000 °C.</p>
+<p>Aluminum got in and density rose at every step. The cross-section told the rest: the upper region was mostly filled, while the lower region still held large pores.</p>
+<p>The likely cause was my own preform. Heavy compaction during printing and a very hot furnace had made it too dense for the metal to travel through. Diffraction also showed aluminum carbide, a brittle phase nobody wants in this material.</p>
+<p><strong>The question it left:</strong> how do you make a preform strong enough to handle and open enough to fill?</p></div>
+<figure><div class="pair"><div><img src="../figures/composites-first-top.jpg" alt="Upper region with most pores filled"><p>Upper region: pores mostly filled</p></div><div><img src="../figures/composites-first-low.jpg" alt="Lower region with large open pores"><p>Lower region: large pores remain</p></div></div>
+<div class="bars" id="b1"></div><figcaption>Bulk density in g/cm³. Electron micrographs of one infiltrated cross-section, scale bars 100 µm. From J. Compos. Sci. 2025, 9, 111, Figures 5 and 6.</figcaption></figure></div></section>
+
+<style>
+.six{display:grid;gap:12px}.six .row{grid-template-columns:7em minmax(0,1fr) 7.6em}
+.six .hd{font-size:14px;color:var(--mut);line-height:1.3}.six .hd b{font-weight:400}
+.track em{font-style:normal;font-size:14px;font-weight:600;color:var(--maroon);padding-left:8px;align-self:center;position:absolute}.track i{position:relative;display:flex}
+.six .low b{color:var(--altx)}
+@media(max-width:480px){.six .row{grid-template-columns:5.6em minmax(0,1fr) 4.4em;gap:8px;font-size:14px}.six .track em{font-size:13px;padding-left:3px}}
+</style>
+<section class="band ch"><div class="two"><div class="txt"><p class="yr">2026, the ceramic</p><h2>Less heat made a better preform</h2>
+<p>I replaced high-temperature sintering with bonding in air and tested three temperatures and two times. The hotter the furnace, the more silica formed and the denser the ceramic became.</p>
+<p>At 1600 °C that backfired. Open porosity fell from about 36% to 10%, and the metal had nowhere to go. Parts bonded at 1200 °C gained about 46% in density during infiltration. Those held at 1600 °C for 4 hours gained 20%.</p>
+<p>The silica skin does a second job. Molten aluminum wets it better than bare silicon carbide. It also likely shields the grains from reacting with the metal: no aluminum carbide was detected this time.</p>
+<p>Longer bonding had a cost: at every temperature, 4-hour samples were softer than 2-hour ones. Hardness ranged from 204 to 341 HV1.</p>
+<p><strong>The question it left:</strong> with a good preform fixed, what in the metal controls filling?</p></div>
+<figure><div class="six" id="b2"></div>
+<figcaption>Density in g/cm³: tan is the bonded ceramic, maroon is the gain from infiltration, on a scale from 0 to 2.8. Means of three samples.</figcaption>
+<div class="pair" style="margin-top:28px"><div><img src="../figures/composites-bond1200.jpg" alt="Angular grains with open gaps"><p>1200 °C, 2 h: sharp grains, open gaps</p></div><div><img src="../figures/composites-bond1600.jpg" alt="Rounded grains joined together"><p>1600 °C, 2 h: grains rounded and joined</p></div></div>
+<figcaption>Bonded ceramic before infiltration, scale bars 5 µm. From Ceram. Int. 2026, 52, 37976, Figure 5 and Tables 3 to 7.</figcaption></figure></div></section>
+
+<style>
+.mg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,28px);margin-top:40px}
+.mg h3{margin:14px 0 4px;font-size:22px}.mg p{font-size:16px}.mg .bars{gap:8px;margin-top:14px}.mg .row{grid-template-columns:4.6em minmax(0,1fr) 2.6em;gap:8px}
+@media(max-width:680px){.mg{grid-template-columns:minmax(0,1fr);gap:32px}}
+.vs{display:flex;height:64px;margin-top:10px}.vs i{display:block}
+.share{margin-top:44px}
+</style>
+<section class="band ch"><div class="two"><div class="txt"><p class="yr">2026, the metal</p><h2>Magnesium matters far more than temperature</h2></div><div class="txt"><p>Using the 1200 °C, 2-hour preform, I varied magnesium at 0, 5 and 10 wt.% and infiltrated at 800 and 1000 °C. Without magnesium the aluminum did not infiltrate at either temperature. With it, metal reached even the fine gaps between grains.</p><p>Magnesium also reacts with the silica skin and aluminum to form spinel (MgAl₂O₄) and free silicon, so filling is partly a chemical process. Again, no aluminum carbide was detected.</p></div></div>
+<style>
+.read{margin-top:40px;padding:20px 22px;background:var(--cream);border-left:3px solid var(--maroon)}.read p{max-width:85ch;margin-top:4px}
+.legend{list-style:none;padding:0!important;display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:12px!important;font-size:16px}
+.legend li,.key li{display:flex;gap:9px;align-items:flex-start}.dot{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid #242323;margin-top:4px}
+.c{background:#e8b45c}.a{background:#b3122f}.o{background:#fff}.x{background:#2fa79b}
+.mg{margin-top:24px}.mg>div{display:grid;grid-template-rows:subgrid;grid-row:span 5;gap:0}.mg{row-gap:0}
+.shot{position:relative}.shot .dot{position:absolute;width:5.6%;height:auto;aspect-ratio:1;margin:0;transform:translate(-50%,-50%);border:1px solid #fff;box-shadow:0 0 0 1px #242323}
+.key{list-style:none;padding:0!important;margin:14px 0 4px!important;font-size:15px;line-height:1.4}.key li+li{margin-top:7px}.key .dot{margin-top:1px}
+@media(max-width:680px){.mg>div{display:block}.mg>div+div{margin-top:36px}}
+</style>
+<div class="read"><h3>How to read these pictures</h3><p>Each label (a₁, a₂ and so on) marks one tiny spot where we measured which chemical elements were present. The color of the dot tells you what we found there. Numbering starts again in each picture.</p>
+<ul class="legend"><li><i class="dot c"></i>Ceramic grain</li><li><i class="dot a"></i>Aluminum metal</li><li><i class="dot o"></i>Silica on the ceramic</li><li><i class="dot x"></i>Mixed or reacted zone</li></ul></div>
+<div class="mg" id="mg"></div>
+<p class="note">Bars show composite density in g/cm³. Microscope images are from the 800 °C samples, scale bars 25 µm. Colored dots were added here to mark the published energy-dispersive X-ray (EDS) spot analyses. From J. Compos. Sci. 2026, 10, 480, Figure 8 and Table 3.</p>
+<div class="share"><h3>Magnesium accounts for 98% of the variation in density</h3><div class="vs" role="img" aria-label="98.3 percent magnesium, 0.8 percent temperature, 0.9 percent interaction and scatter"><i style="width:98.3%;background:var(--al)"></i><i style="width:.8%;background:var(--sic)"></i><i style="width:.9%;background:var(--mut)"></i></div>
+<p class="note">Share of the total sum of squares in the two-way ANOVA. Magnesium: F = 715.5, p &lt; 0.001. Temperature, the thin tan slice: 0.8%, F = 11.7, p = 0.005. The remaining 0.9% is interaction and scatter.</p></div></section>
+
+<style>
+.rec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:32px}.rec dt{font-size:16px}.rec dd{font-size:clamp(28px,3.6vw,46px);font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:4px 0 8px}.rec div{border-top:3px solid var(--maroon);padding-top:12px}.rec p{font-size:16px}
+@media(max-width:860px){.rec{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:400px){.rec{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band yel" id="recipe"><h2>The densest recipe so far</h2><dl class="rec">
+<div><dt>Bond in air</dt><dd>1200 °C</dd><dd style="all:unset"><p>2 hours, which leaves about 36% open porosity</p></dd></div>
+<div><dt>Magnesium</dt><dd>10 wt.%</dd><dd style="all:unset"><p>the main lever, mixed with aluminum powder</p></dd></div>
+<div><dt>Infiltrate</dt><dd>1000 °C</dd><dd style="all:unset"><p>3 hours in argon, with no applied pressure</p></dd></div>
+<div><dt>Result</dt><dd>2.73 g/cm³</dd><dd style="all:unset"><p>800 °C gives 2.63, if a cooler furnace matters more</p></dd></div></dl></section>
+
+<style>.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}.cols ul{padding-left:1.1em;margin-top:12px;font-size:16px}.cols li+li{margin-top:8px}@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band"><div class="cols">
+<div><h3>What I did</h3><ul><li>Planned the experiments: 3 × 2 factorial designs with three replicates in both 2026 studies</li><li>Carried out experiments and data analysis with my co-authors</li><li>Wrote the original drafts, with co-authors</li></ul></div>
+<div><h3>Methods behind the results</h3><ul><li>Binder jetting on an ExOne Innovent+</li><li>Debinding, air bonding and melt infiltration</li><li>Archimedes density and open porosity</li><li>X-ray diffraction with Rietveld refinement</li><li>Electron microscopy with element mapping (EDS)</li><li>Vickers hardness and two-way ANOVA</li></ul></div>
+<div><h3>What comes next</h3><ul><li>Compressive and flexural strength, fracture toughness and wear, which are not yet measured</li><li>Direct measurement of wetting, infiltration depth and remaining porosity</li><li>Pressure- or vacuum-assisted infiltration for more even filling</li></ul></div></div></section>
+
+<style>.pap{list-style:none;padding:0;margin-top:28px}.pap li{display:grid;grid-template-columns:4em minmax(0,1fr) auto;gap:8px 24px;padding:22px 0;border-top:1px solid var(--line);align-items:start}.pap p{font-size:15px;color:var(--mut);margin-top:6px}.pap a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;background:var(--ink);color:var(--bg);text-decoration:none;border-radius:4px;font-weight:500;font-size:16px}
+@media(max-width:680px){.pap li{grid-template-columns:minmax(0,1fr)}.pap a{justify-self:start}}
+</style>
+<section class="band ch" id="papers"><h2>Read the papers</h2><ol class="pap">
+<li><b>2025</b><div><h3>Fabrication of SiC–Aluminum Composites via Binder Jetting 3D Printing and Infiltration: A Feasibility Study</h3><p>F. Khan, J. Sanders, M. S. Arman, M. M. Pasha, S. Kachur, Z. Pei. Journal of Composites Science 9, 111.</p></div><a href="https://doi.org/10.3390/jcs9030111">Open paper</a></li>
+<li><b>2026</b><div><h3>Fabrication of SiC-Aluminum Composites via Binder Jetting 3D Printing and Infiltration: Effects of Air-Assisted Oxidation Bonding Conditions</h3><p>F. Khan, E. Dimitriou, M. Dujovic, M. S. Arman, M. Radovic, N. Michailidis, Z. Pei, S. Kachur. Ceramics International 52, 37976–37990.</p></div><a href="https://doi.org/10.1016/j.ceramint.2026.06.274">Open paper</a></li>
+<li><b>2026</b><div><h3>Fabrication of SiC/Al-Mg Composites via Binder Jetting 3D Printing and Infiltration: Effects of Mg Content and Infiltration Temperature</h3><p>F. Khan, E. Dimitriou, M. Dujović, M. S. Arman, M. Radovic, Z. Pei, S. Kachur. Journal of Composites Science 10, 480.</p></div><a href="https://doi.org/10.3390/jcs10090480">Open paper</a></li></ol></section>
+<section class="band"><p class="src">Micrographs are cropped from the three open-access papers above, © the authors, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The research was carried out with the co-authors listed.</p><p style="margin-top:20px"><a class="btn secondary" href="../index.html#research">← Back to all research</a></p></section></main><footer><div class="wrap"><span>© Fahim Khan</span><a href="mailto:fahimkhanprionto@tamu.edu">Contact</a><a href="../index.html#research">All research projects ↑</a></div></footer><script>{
+const $=i=>document.getElementById(i);
+const w=v=>v/2.8*100;
+// spots in label order: [x%, y%, type]; types follow the paper's interpretation of each EDS point
+const spots={'no-mg':[[67.8,8.8,'c'],[8.5,18.7,'o'],[50.7,30.1,'o'],[25.1,78.9,'c'],[67.2,85.4,'o']],
+'5mg':[[68.6,5,'c'],[18.7,2.6,'x'],[41.6,13.2,'a'],[49,57,'a'],[85.1,57,'c'],[39.1,77.2,'x']],
+'10mg':[[35.5,87.1,'x'],[27.3,15.5,'c'],[39.9,2.6,'x'],[62.8,69.9,'a'],[72.7,41.8,'x'],[91.7,7.3,'x']]};
+const keys={'no-mg':[['c','a₁, a₄','ceramic grains'],['o','a₂, a₃, a₅','silica, the thin oxide skin on the grains']],
+'5mg':[['c','a₁, a₅','ceramic grains'],['a','a₃, a₄','aluminum that filled the gaps'],['x','a₂','oxide formed by reaction'],['x','a₆','ceramic, likely coated with aluminum']],
+'10mg':[['c','a₂','ceramic grain'],['a','a₄','aluminum that filled the gaps'],['x','a₁','aluminum and magnesium together'],['x','a₃, a₅, a₆','ceramic and metal too close to separate']]};
+$('b1').innerHTML=[['Printed',1.8,0],['Sintered',2.07,0],['Infiltrated',2.07,.29]].map(([n,a,g])=>`<div class="row"><span>${n}</span><div class="track"><i class="s" style="width:${w(a)}%"></i><i class="m" style="width:${w(g)}%"></i></div><b>${(a+g).toFixed(2)}</b></div>`).join('');
+$('b2').innerHTML='<div class="row hd"><span>Bonding</span><span>Density before and after</span><b>Open porosity before</b></div>'+[['1200 °C, 2 h',1.81,2.64,35.9],['1200 °C, 4 h',1.82,2.65,33.9],['1400 °C, 2 h',1.83,2.63,32.8],['1400 °C, 4 h',1.85,2.62,32.1],['1600 °C, 2 h',2.09,2.59,10.0],['1600 °C, 4 h',2.10,2.52,9.9]].map(([n,a,b,p])=>`<div class="row${p<20?' low':''}"><span>${n}</span><div class="track"><i class="s" style="width:${w(a)}%"><em>${a.toFixed(2)}</em></i><i class="m" style="width:${w(b-a)}%"><em style="color:#fff">${b.toFixed(2)}</em></i></div><b>${p.toFixed(1)}%</b></div>`).join('');
+$('mg').innerHTML=[['no-mg','No magnesium','Ceramic only, with no infiltration seen.',1.73,1.80],['5mg','5 wt.% magnesium','Aluminum surrounds the grains.',2.14,2.17],['10mg','10 wt.% magnesium','The densest samples, with spinel at the interfaces.',2.63,2.73]].map(([f,h,t,a,b])=>`<div><div class="shot"><img src="../figures/composites-2026-sem-${f}.jpg" alt="Microscope image, ${h}">${spots[f].map(([x,y,c])=>`<i class="dot ${c}" style="left:${x}%;top:${y}%"></i>`).join('')}</div><ul class="key">${keys[f].map(([c,n,t])=>`<li><i class="dot ${c}"></i><span><b>${n}</b>: ${t}</span></li>`).join('')}</ul><h3>${h}</h3><p>${t}</p><div class="bars">${[['800 °C',a],['1000 °C',b]].map(([n,v])=>`<div class="row"><span>${n}</span><div class="track"><i style="width:${w(v)}%;background:var(--ink)"></i></div><b>${v.toFixed(2)}</b></div>`).join('')}</div></div>`).join('');
+// schematic grains: one packing, four stages
+let sd=7;const r=()=>(sd=sd*16807%2147483647)/2147483647,G=[];
+for(let t=0;t<2600&&G.length<46;t++){const R=t<60?26:t<500?14:8,x=r()*240,y=r()*180;if(G.every(g=>Math.hypot(g.x-x,g.y-y)>(g.R+R)*.93)){const n=5+(r()*3|0),o=r()*6;G.push({x,y,R,p:Array.from({length:n},(_,i)=>{const a=o+i/n*6.283,q=R*(.78+r()*.3);return (x+q*Math.cos(a)).toFixed(1)+','+(y+q*Math.sin(a)).toFixed(1)}).join(' ')})}}
+const gr=k=>G.map(g=>`<polygon points="${g.p}" fill="#d9c3a5" stroke="${k?'#ffffff':'#9b8268'}" stroke-width="${k?3:1}" stroke-linejoin="round"/>`).join('');
+const dr=G.slice(0,26).map(g=>`<circle cx="${(g.x+g.R*.9).toFixed(1)}" cy="${(g.y+g.R*.5).toFixed(1)}" r="4.5" fill="#1f8fe0"/>`).join('');
+const lab=(x,y,t,W)=>`<rect x="${x}" y="${y}" width="${W}" height="22" fill="#1a1620"/><text x="${x+8}" y="${y+15.5}" font-size="13" fill="#fff">${t}</text>`;
+$('s0').innerHTML=gr(0)+dr+lab(0,158,'blue: binder',90);
+$('s1').innerHTML=gr(1)+lab(0,158,'white: silica skin',122);
+$('s2').innerHTML='<path d="M0 0H150C120 40 165 70 128 105S150 150 118 180H0Z" fill="#8a1a30"/>'+gr(1)+lab(0,158,'maroon: molten metal',150);
+$('s3').innerHTML='<rect width="240" height="180" fill="#8a1a30"/>'+gr(1)+lab(0,158,'filled composite',114);
+}</script></body></html>
